@@ -1,1 +1,2 @@
 # Problem_3
+solución al problema 3 de la fase 5 (Evaluación Final POA) del curso fundamentos de programación (213022) - UNAD. calcular la cantidad de artículos a reabastecer a partir de una matriz de inventario en Python
